@@ -1,0 +1,2 @@
+System.register(["react/jsx-runtime","react"],(function(n){"use strict";var r,c,i;return{setters:[function(t){r=t.jsx},function(t){c=t.default,i=t.useContext}],execute:(function(){const t=c.createContext(void 0),u=n("u",()=>{const e=i(t);if(!e)throw new Error("useTrackingContext must be used within TrackingProvider");return e}),a=n("T",({children:e,canonicalUrl:o})=>{const s=new URL(o);return r(t.Provider,{value:{sourcePagePath:s.pathname},children:e})})})}}));
+//# sourceMappingURL=trackingContext-CKmcqc10.js.map
